@@ -1,0 +1,9 @@
+[
+  {
+    "id": "purchase_001",
+    "amount": 3000,
+    "pricePerOz": 2350.5,
+    "goldBoughtOz": 1.2763,
+    "createdAt": "2026-04-14T12:05:00.000Z"
+  }
+]
